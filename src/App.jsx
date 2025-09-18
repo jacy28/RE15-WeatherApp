@@ -9,7 +9,7 @@ function App() {
   const [weather, setWeather] = useState(null);
   const [loading, setLoading] = useState(false);
 
-  const API_KEY = "9331838286d62b314f510827cc28f353"; 
+  const API_KEY = "d3a023977e70e9144a4b0b3f209f8799"; 
 
   useEffect(() => {
     if (!city) return;
